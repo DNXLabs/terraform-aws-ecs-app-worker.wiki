@@ -8,8 +8,6 @@ module "ecs_app_worker" {
 
   cluster_name     = each.value.cluster_name
   vpc_id           = data.aws_vpc.selected[0].id
-  service_role_arn = module.ecs_cluster[each.value.cluster_name].ecs_service_iam_role_arn
-  task_role_arn    = module.ecs_cluster[each.value.cluster_name].ecs_task_iam_role_arn
   desired_count    = each.value.desired_count
   cpu              = each.value.cpu
   memory           = each.value.memory
