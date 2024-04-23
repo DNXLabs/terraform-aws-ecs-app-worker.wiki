@@ -32,7 +32,7 @@ module "ecs_app_worker" {
 ```
 
 ### Example Workspace:
-```json
+```yaml
 ecs:
   clusters:
     - name: staging
